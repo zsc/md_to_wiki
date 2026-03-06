@@ -1,0 +1,333 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>技能依赖 - OpenClaw 概念百科</title>
+    <link rel="stylesheet" href="assets/site.css" />
+    <script defer src="assets/site.js"></script>
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="topbar-inner">
+        <a class="brand" href="index.html">OpenClaw 概念百科</a>
+        <div class="topbar-spacer"></div>
+        <input id="searchBox" class="search" type="search" placeholder="搜索…" autocomplete="off" />
+      </div>
+      <div id="searchResults" class="search-results" hidden></div>
+    </header>
+
+    <main class="layout">
+      <aside class="sidebar">
+        <div class="sidebar-title">导航</div>
+        <ul class="sidebar-list">
+          <li><a href="index.html">首页</a></li>
+          <li><a href="topic-index.html">主题</a></li>
+          <li><a href="table-index.html">表格</a></li>
+          <li><a href="disambig-index.html">消歧</a></li>
+        </ul>
+        <div class="sidebar-title">全部页面</div>
+        <ul class="sidebar-list sidebar-pages">
+          
+          <li><a href="core-agent-8896f0c3.html">Agent</a></li>
+          
+          <li><a href="cli-build-349fef79.html">build</a></li>
+          
+          <li><a href="cli-config-7f48b336.html">config</a></li>
+          
+          <li><a href="cli-doctor-7ce2dc7f.html">doctor</a></li>
+          
+          <li><a href="cli-eval-6b854f0c.html">eval</a></li>
+          
+          <li><a href="project-faq-4080d166.html">FAQ</a></li>
+          
+          <li><a href="tools-http-工具-1be72cdf.html">HTTP 工具</a></li>
+          
+          <li><a href="cli-init-1ea64c93.html">init</a></li>
+          
+          <li><a href="cli-logs-c8019eec.html">logs</a></li>
+          
+          <li><a href="project-openclaw-3c1a95d4.html">OpenClaw</a></li>
+          
+          <li><a href="cli-openclaw-cli-069ac701.html">openclaw CLI</a></li>
+          
+          <li><a href="safety-pii-63986091.html">PII</a></li>
+          
+          <li><a href="prompting-rag-56e7da00.html">RAG</a></li>
+          
+          <li><a href="cli-run-e8c65970.html">run</a></li>
+          
+          <li><a href="tools-shell-工具-9a7e2409.html">Shell 工具</a></li>
+          
+          <li><a href="cli-skills-470b3c3e.html">skills</a></li>
+          
+          <li><a href="cli-tools-98fa55e4.html">tools</a></li>
+          
+          <li><a href="prompting-上下文打包-c2d06d0c.html">上下文打包</a></li>
+          
+          <li><a href="core-上下文窗口-68bf1a95.html">上下文窗口</a></li>
+          
+          <li><a href="core-任务-08bd4b04.html">任务</a></li>
+          
+          <li><a href="core-函数调用-37fc4d3c.html">函数调用</a></li>
+          
+          <li><a href="memory-分块-9ae12964.html">分块</a></li>
+          
+          <li><a href="memory-去重-97ccc12f.html">去重</a></li>
+          
+          <li><a href="core-反思与自检-cdbfd23b.html">反思与自检</a></li>
+          
+          <li><a href="ops-可观测性-240af544.html">可观测性</a></li>
+          
+          <li><a href="memory-向量嵌入-dc97b2fe.html">向量嵌入</a></li>
+          
+          <li><a href="tools-向量库工具-ac13e4fa.html">向量库工具</a></li>
+          
+          <li><a href="prompting-多语言与本地化-8a0fd262.html">多语言与本地化</a></li>
+          
+          <li><a href="safety-审计日志-b756a881.html">审计日志</a></li>
+          
+          <li><a href="safety-密钥管理-f72d65dd.html">密钥管理</a></li>
+          
+          <li><a href="prompting-少样例-acd82152.html">少样例</a></li>
+          
+          <li><a href="tools-工具-326a0414.html">工具</a></li>
+          
+          <li><a href="tools-工具-schema-d3d3a671.html">工具 Schema</a></li>
+          
+          <li><a href="prompting-工具使用提示-94f3828c.html">工具使用提示</a></li>
+          
+          <li><a href="tools-工具沙箱-7c02bc8c.html">工具沙箱</a></li>
+          
+          <li><a href="core-工具调用-6415cd27.html">工具调用</a></li>
+          
+          <li><a href="tools-工具路由-a0eaad59.html">工具路由</a></li>
+          
+          <li><a href="runtime-幂等-c6e02eda.html">幂等</a></li>
+          
+          <li><a href="runtime-并发-27261d1d.html">并发</a></li>
+          
+          <li><a href="project-扩展与插件-97e32422.html">扩展与插件</a></li>
+          
+          <li><a href="skills-技能-b6208420.html">技能</a></li>
+          
+          <li><a href="skills-技能依赖-4c00e5af.html">技能依赖</a></li>
+          
+          <li><a href="skills-技能发布-3770ef68.html">技能发布</a></li>
+          
+          <li><a href="skills-技能打包-6b2b1144.html">技能打包</a></li>
+          
+          <li><a href="skills-技能文档-8d42a55b.html">技能文档</a></li>
+          
+          <li><a href="skills-技能测试-fe70cb11.html">技能测试</a></li>
+          
+          <li><a href="skills-技能清单-6ad83e45.html">技能清单</a></li>
+          
+          <li><a href="skills-技能版本管理-f3598b40.html">技能版本管理</a></li>
+          
+          <li><a href="prompting-拒答与安全提示-861c64b1.html">拒答与安全提示</a></li>
+          
+          <li><a href="ops-指标-5435b3a3.html">指标</a></li>
+          
+          <li><a href="prompting-提示模板-16eb5a08.html">提示模板</a></li>
+          
+          <li><a href="prompting-提示注入-da0fe261.html">提示注入</a></li>
+          
+          <li><a href="core-提示词-b3c932fc.html">提示词</a></li>
+          
+          <li><a href="memory-摘要-9de3df2b.html">摘要</a></li>
+          
+          <li><a href="safety-数据外泄-2f4b5b48.html">数据外泄</a></li>
+          
+          <li><a href="tools-数据库工具-7587bf43.html">数据库工具</a></li>
+          
+          <li><a href="safety-数据最小化-97e50e37.html">数据最小化</a></li>
+          
+          <li><a href="tools-文件系统工具-cd67e1d2.html">文件系统工具</a></li>
+          
+          <li><a href="safety-文件访问策略-06972cde.html">文件访问策略</a></li>
+          
+          <li><a href="runtime-断点续跑-63a32009.html">断点续跑</a></li>
+          
+          <li><a href="ops-日志-c916f8a8.html">日志</a></li>
+          
+          <li><a href="safety-最小权限-2098e020.html">最小权限</a></li>
+          
+          <li><a href="project-术语表-8ab7dca8.html">术语表</a></li>
+          
+          <li><a href="skills-权限模型-2f16574f.html">权限模型</a></li>
+          
+          <li><a href="memory-来源标注-1a6bc501.html">来源标注</a></li>
+          
+          <li><a href="project-架构概览-c2d7712f.html">架构概览</a></li>
+          
+          <li><a href="runtime-检查点-37079d3f.html">检查点</a></li>
+          
+          <li><a href="memory-检索-d1640bbf.html">检索</a></li>
+          
+          <li><a href="core-步骤-555f9747.html">步骤</a></li>
+          
+          <li><a href="safety-沙箱-475203c6.html">沙箱</a></li>
+          
+          <li><a href="runtime-流式输出-8c4b5247.html">流式输出</a></li>
+          
+          <li><a href="project-版本与兼容性-7a0326f3.html">版本与兼容性</a></li>
+          
+          <li><a href="core-状态-1703a70a.html">状态</a></li>
+          
+          <li><a href="memory-短期记忆-daa76915.html">短期记忆</a></li>
+          
+          <li><a href="core-系统提示-eb322f2c.html">系统提示</a></li>
+          
+          <li><a href="safety-红队测试-3ffe5b2a.html">红队测试</a></li>
+          
+          <li><a href="core-约束-d32664ad.html">约束</a></li>
+          
+          <li><a href="core-结构化输出-f075c9ab.html">结构化输出</a></li>
+          
+          <li><a href="memory-缓存-a4af2be7.html">缓存</a></li>
+          
+          <li><a href="safety-网络策略-6412b7e7.html">网络策略</a></li>
+          
+          <li><a href="skills-能力-capability-894810ab.html">能力（capability）</a></li>
+          
+          <li><a href="prompting-角色提示-8e9a7e22.html">角色提示</a></li>
+          
+          <li><a href="core-计划-ee103d4f.html">计划</a></li>
+          
+          <li><a href="memory-记忆-5a4ce71b.html">记忆</a></li>
+          
+          <li><a href="project-设计原则-083ab746.html">设计原则</a></li>
+          
+          <li><a href="ops-评测与回归-cb0659ae.html">评测与回归</a></li>
+          
+          <li><a href="runtime-调度器-f9907604.html">调度器</a></li>
+          
+          <li><a href="project-贡献指南-d598f1cb.html">贡献指南</a></li>
+          
+          <li><a href="runtime-超时-c3ccab55.html">超时</a></li>
+          
+          <li><a href="project-路线图-1ca6ced7.html">路线图</a></li>
+          
+          <li><a href="core-输出校验-740d98a3.html">输出校验</a></li>
+          
+          <li><a href="prompting-输出格式约定-678d4914.html">输出格式约定</a></li>
+          
+          <li><a href="runtime-运行循环-5f727273.html">运行循环</a></li>
+          
+          <li><a href="tools-连接器-d2abd37e.html">连接器</a></li>
+          
+          <li><a href="project-配置约定-973b8084.html">配置约定</a></li>
+          
+          <li><a href="runtime-重试-f1222c6f.html">重试</a></li>
+          
+          <li><a href="ops-链路追踪-201e098d.html">链路追踪</a></li>
+          
+          <li><a href="memory-长期记忆-3928b90a.html">长期记忆</a></li>
+          
+          <li><a href="runtime-队列-2f94a574.html">队列</a></li>
+          
+          <li><a href="core-预算与成本-ae0de136.html">预算与成本</a></li>
+          
+        </ul>
+      </aside>
+
+      <article class="content">
+        <h1 class="page-title">技能依赖</h1>
+        <div class="muted">源文件: Skills/技能依赖.md</div>
+
+        
+          <div class="toc"><div class="toc-title">目录</div><ul><li><a href="#核心要点">核心要点</a></li><li><a href="#相关">相关</a></li></ul></div>
+        
+
+        <div class="page-body">
+          <p>技能依赖：<a href="skills-技能-b6208420.html">技能</a>之间的依赖与冲突处理。</p>
+<h2 id="核心要点">核心要点</h2>
+<ul>
+<li>先把边界写清楚：输入、输出、权限与失败策略。</li>
+<li>尽量可重复：同输入应得到稳定结果（或可解释差异）。</li>
+<li>先保守再扩展：宁可少做，不要越权。</li>
+</ul>
+<h2 id="相关">相关</h2>
+<ul>
+<li><a href="skills-技能清单-6ad83e45.html" data-mdwiki="wikilink">技能清单</a></li>
+<li><a href="project-版本与兼容性-7a0326f3.html" data-mdwiki="wikilink">版本与兼容性</a></li>
+<li><a href="tools-工具-326a0414.html" data-mdwiki="wikilink">工具</a></li>
+</ul>
+
+        </div>
+
+        <section class="links-section">
+          <h2>链接</h2>
+          
+            <h3>本页链接到</h3>
+            <ul>
+              
+                <li><a href="tools-工具-326a0414.html">工具</a></li>
+              
+                <li><a href="skills-技能-b6208420.html">技能</a></li>
+              
+                <li><a href="skills-技能清单-6ad83e45.html">技能清单</a></li>
+              
+                <li><a href="project-版本与兼容性-7a0326f3.html">版本与兼容性</a></li>
+              
+            </ul>
+          
+
+          
+            <h3>链接到此页</h3>
+            <ul>
+              
+                <li><a href="skills-技能清单-6ad83e45.html">技能清单</a></li>
+              
+            </ul>
+          
+        </section>
+      </article>
+
+      
+      <aside class="infobox">
+        <div class="infobox-title">Info</div>
+        <table class="infobox-table">
+          <tbody>
+            
+              
+              <tr><th>用途</th><td>技能之间的依赖与冲突处理</td></tr>
+              
+            
+              
+              <tr>
+                <th>相关</th>
+                <td>
+                  <ul>
+                    
+                      <li><a href="skills-技能清单-6ad83e45.html">技能清单</a></li>
+                    
+                      <li><a href="project-版本与兼容性-7a0326f3.html">版本与兼容性</a></li>
+                    
+                      <li><a href="tools-工具-326a0414.html">工具</a></li>
+                    
+                  </ul>
+                </td>
+              </tr>
+              
+            
+              
+              <tr><th>type</th><td><a href="skills-技能-b6208420.html">技能</a></td></tr>
+              
+            
+              
+              <tr><th>status</th><td>stable</td></tr>
+              
+            
+          </tbody>
+        </table>
+      </aside>
+      
+    </main>
+
+    <footer class="footer">
+      <div class="muted">由 mdwiki 构建。</div>
+    </footer>
+  </body>
+</html>

@@ -26,6 +26,9 @@ python -m mdwiki build --config mdwiki.example.yml
 - `example_linux/`：中文 Linux 命令行工具百科（约 100 页，抓核心）
   - 构建：`python -m mdwiki build --config example_linux/mdwiki.yml`
   - 输出：`example_linux/html/index.html`
+- `example_openclaw/`：中文 OpenClaw 概念百科（约 100 页，抓核心）
+  - 构建：`python -m mdwiki build --config example_openclaw/mdwiki.yml`
+  - 输出：`example_openclaw/html/index.html`
 
 构建产物：
 
