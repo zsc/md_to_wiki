@@ -1,0 +1,327 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>镜像与容器 - Linux 命令行工具百科</title>
+    <link rel="stylesheet" href="assets/site.css" />
+    <script defer src="assets/site.js"></script>
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="topbar-inner">
+        <a class="brand" href="index.html">Linux 命令行工具百科</a>
+        <div class="topbar-spacer"></div>
+        <input id="searchBox" class="search" type="search" placeholder="搜索…" autocomplete="off" />
+      </div>
+      <div id="searchResults" class="search-results" hidden></div>
+    </header>
+
+    <main class="layout">
+      <aside class="sidebar">
+        <div class="sidebar-title">导航</div>
+        <ul class="sidebar-list">
+          <li><a href="index.html">首页</a></li>
+          <li><a href="topic-index.html">主题</a></li>
+          <li><a href="table-index.html">表格</a></li>
+          <li><a href="disambig-index.html">消歧</a></li>
+        </ul>
+        <div class="sidebar-title">全部页面</div>
+        <ul class="sidebar-list sidebar-pages">
+          
+          <li><a href="concepts-help-09d9d50b.html">--help</a></li>
+          
+          <li><a href="tools-awk-f983fa30.html">awk</a></li>
+          
+          <li><a href="tools-bat-5230a55c.html">bat</a></li>
+          
+          <li><a href="tools-chmod-1cc4a224.html">chmod</a></li>
+          
+          <li><a href="tools-chown-2abd5013.html">chown</a></li>
+          
+          <li><a href="tools-cmake-76e15533.html">cmake</a></li>
+          
+          <li><a href="tools-conda-8669c8f4.html">conda</a></li>
+          
+          <li><a href="tools-cron-63d60e39.html">cron</a></li>
+          
+          <li><a href="tools-crontab-85dc048b.html">crontab</a></li>
+          
+          <li><a href="tools-curl-b2e8573e.html">curl</a></li>
+          
+          <li><a href="tools-df-b1ac3622.html">df</a></li>
+          
+          <li><a href="tools-dig-fc49aa00.html">dig</a></li>
+          
+          <li><a href="concepts-dns-09db9ccb.html">DNS</a></li>
+          
+          <li><a href="tools-docker-29d91450.html">docker</a></li>
+          
+          <li><a href="tools-du-927e62dd.html">du</a></li>
+          
+          <li><a href="tools-env-04221ab4.html">env</a></li>
+          
+          <li><a href="tools-fd-4be09a0c.html">fd</a></li>
+          
+          <li><a href="tools-find-7c4f4132.html">find</a></li>
+          
+          <li><a href="tools-fzf-89c9b40e.html">fzf</a></li>
+          
+          <li><a href="tools-gh-8b73dcbc.html">gh</a></li>
+          
+          <li><a href="tools-git-a7a160ef.html">git</a></li>
+          
+          <li><a href="tools-gpg-b4ad397d.html">gpg</a></li>
+          
+          <li><a href="tools-grep-6b515177.html">grep</a></li>
+          
+          <li><a href="tools-gzip-bc6ce29d.html">gzip</a></li>
+          
+          <li><a href="tools-htop-a642191c.html">htop</a></li>
+          
+          <li><a href="tools-ip-8de00c77.html">ip</a></li>
+          
+          <li><a href="tools-journalctl-a3135150.html">journalctl</a></li>
+          
+          <li><a href="tools-jq-c31cc8a5.html">jq</a></li>
+          
+          <li><a href="tools-less-ec998ec3.html">less</a></li>
+          
+          <li><a href="tools-lsof-0baadd74.html">lsof</a></li>
+          
+          <li><a href="tools-make-a462d5b7.html">make</a></li>
+          
+          <li><a href="tools-mamba-3e4cc871.html">mamba</a></li>
+          
+          <li><a href="tools-man-3305d72c.html">man</a></li>
+          
+          <li><a href="tools-nano-631e90ba.html">nano</a></li>
+          
+          <li><a href="tools-ninja-adf52a11.html">ninja</a></li>
+          
+          <li><a href="tools-openssl-c366af7f.html">openssl</a></li>
+          
+          <li><a href="concepts-path-63978fc0.html">PATH</a></li>
+          
+          <li><a href="tools-pdm-ebcf4dfd.html">pdm</a></li>
+          
+          <li><a href="tools-ping-76049d3d.html">ping</a></li>
+          
+          <li><a href="tools-pip-f8ee5457.html">pip</a></li>
+          
+          <li><a href="tools-pipx-6c7bf27a.html">pipx</a></li>
+          
+          <li><a href="tools-podman-a0d41d8c.html">podman</a></li>
+          
+          <li><a href="tools-poetry-1551aaae.html">poetry</a></li>
+          
+          <li><a href="tools-ps-6cc9de6e.html">ps</a></li>
+          
+          <li><a href="tools-pyenv-f458857a.html">pyenv</a></li>
+          
+          <li><a href="tools-python-dac38821.html">python</a></li>
+          
+          <li><a href="concepts-rg-缩写-1d474cce.html">rg (缩写)</a></li>
+          
+          <li><a href="tools-ripgrep-de861834.html">ripgrep</a></li>
+          
+          <li><a href="tools-rsync-827e9c06.html">rsync</a></li>
+          
+          <li><a href="tools-scp-f0993736.html">scp</a></li>
+          
+          <li><a href="tools-sed-4213c32a.html">sed</a></li>
+          
+          <li><a href="concepts-shell-3936868e.html">shell</a></li>
+          
+          <li><a href="tools-ss-a35ceb28.html">ss</a></li>
+          
+          <li><a href="tools-ssh-b858ef8e.html">ssh</a></li>
+          
+          <li><a href="concepts-ssh-密钥-763a0359.html">SSH 密钥</a></li>
+          
+          <li><a href="tools-sudo-9d4c8ed8.html">sudo</a></li>
+          
+          <li><a href="tools-systemctl-5cf7fe5c.html">systemctl</a></li>
+          
+          <li><a href="concepts-systemd-57892879.html">systemd</a></li>
+          
+          <li><a href="tools-tar-f700bc74.html">tar</a></li>
+          
+          <li><a href="tools-tee-4bee40f3.html">tee</a></li>
+          
+          <li><a href="concepts-tls-2a54b399.html">TLS</a></li>
+          
+          <li><a href="tools-tmux-b3320175.html">tmux</a></li>
+          
+          <li><a href="tools-top-d954c8b2.html">top</a></li>
+          
+          <li><a href="tools-traceroute-e906a294.html">traceroute</a></li>
+          
+          <li><a href="tools-tree-2e037886.html">tree</a></li>
+          
+          <li><a href="tools-unzip-6638af90.html">unzip</a></li>
+          
+          <li><a href="tools-uv-5a6c0952.html">uv</a></li>
+          
+          <li><a href="tools-venv-c0756d15.html">venv</a></li>
+          
+          <li><a href="tools-vim-cc0fa547.html">vim</a></li>
+          
+          <li><a href="tools-virtualenv-f7c2f55d.html">virtualenv</a></li>
+          
+          <li><a href="tools-wget-f3de459a.html">wget</a></li>
+          
+          <li><a href="tools-which-eb3f0334.html">which</a></li>
+          
+          <li><a href="tools-xargs-7a08b08d.html">xargs</a></li>
+          
+          <li><a href="tools-yq-0de93378.html">yq</a></li>
+          
+          <li><a href="tools-zip-659be6c3.html">zip</a></li>
+          
+          <li><a href="concepts-代理与环境变量-e751b37c.html">代理与环境变量</a></li>
+          
+          <li><a href="concepts-作业控制-bd062b77.html">作业控制</a></li>
+          
+          <li><a href="concepts-信号-c65aa478.html">信号</a></li>
+          
+          <li><a href="concepts-包管理器-2f5688f1.html">包管理器</a></li>
+          
+          <li><a href="concepts-卷与挂载-d444073e.html">卷与挂载</a></li>
+          
+          <li><a href="concepts-命令行参数-e83302be.html">命令行参数</a></li>
+          
+          <li><a href="cheatsheets-命令行排障清单-d1b91b78.html">命令行排障清单</a></li>
+          
+          <li><a href="concepts-容器基础-214032ed.html">容器基础</a></li>
+          
+          <li><a href="concepts-文件描述符-dbe57b12.html">文件描述符</a></li>
+          
+          <li><a href="concepts-文件系统层次结构-2c0860b8.html">文件系统层次结构</a></li>
+          
+          <li><a href="concepts-日志-3a884292.html">日志</a></li>
+          
+          <li><a href="concepts-权限模型-f45f792e.html">权限模型</a></li>
+          
+          <li><a href="concepts-标准输入输出-4929c07a.html">标准输入输出</a></li>
+          
+          <li><a href="concepts-正则表达式-298da08d.html">正则表达式</a></li>
+          
+          <li><a href="concepts-环境变量-1b9d143e.html">环境变量</a></li>
+          
+          <li><a href="concepts-用户与组-52bb6790.html">用户与组</a></li>
+          
+          <li><a href="concepts-管道-31378619.html">管道</a></li>
+          
+          <li><a href="concepts-终端与-tty-ef8290b5.html">终端与 TTY</a></li>
+          
+          <li><a href="concepts-编码与-utf-8-ccc4a2dc.html">编码与 UTF-8</a></li>
+          
+          <li><a href="concepts-软链接与硬链接-c3d9553f.html">软链接与硬链接</a></li>
+          
+          <li><a href="concepts-进程与线程-a0476e98.html">进程与线程</a></li>
+          
+          <li><a href="concepts-退出码-876b5a59.html">退出码</a></li>
+          
+          <li><a href="concepts-通配符-942d1be9.html">通配符</a></li>
+          
+          <li><a href="concepts-重定向-29cc6a9e.html">重定向</a></li>
+          
+          <li><a href="concepts-镜像与容器-1fe4790c.html">镜像与容器</a></li>
+          
+        </ul>
+      </aside>
+
+      <article class="content">
+        <h1 class="page-title">镜像与容器</h1>
+        <div class="muted">源文件: Concepts/镜像与容器.md</div>
+
+        
+          <div class="toc"><div class="toc-title">目录</div><ul><li><a href="#核心要点">核心要点</a></li><li><a href="#相关">相关</a></li></ul></div>
+        
+
+        <div class="page-body">
+          <p>镜像与容器：镜像、容器、层与运行时。</p>
+<h2 id="核心要点">核心要点</h2>
+<ul>
+<li>优先看 <code>--help</code> / <code>man</code>，再结合实际场景选择参数。</li>
+<li>需要组合时，先用 <code>管道</code> 把数据流串起来。</li>
+</ul>
+<h2 id="相关">相关</h2>
+<ul>
+<li><a href="tools-docker-29d91450.html" data-mdwiki="wikilink">docker</a></li>
+<li><a href="tools-podman-a0d41d8c.html" data-mdwiki="wikilink">podman</a></li>
+</ul>
+
+        </div>
+
+        <section class="links-section">
+          <h2>链接</h2>
+          
+            <h3>本页链接到</h3>
+            <ul>
+              
+                <li><a href="tools-docker-29d91450.html">docker</a></li>
+              
+                <li><a href="tools-podman-a0d41d8c.html">podman</a></li>
+              
+            </ul>
+          
+
+          
+            <h3>链接到此页</h3>
+            <ul>
+              
+                <li><a href="tools-docker-29d91450.html">docker</a></li>
+              
+                <li><a href="concepts-容器基础-214032ed.html">容器基础</a></li>
+              
+            </ul>
+          
+        </section>
+      </article>
+
+      
+      <aside class="infobox">
+        <div class="infobox-title">Info</div>
+        <table class="infobox-table">
+          <tbody>
+            
+              
+              <tr><th>用途</th><td>镜像、容器、层与运行时</td></tr>
+              
+            
+              
+              <tr>
+                <th>相关</th>
+                <td>
+                  <ul>
+                    
+                      <li><a href="tools-docker-29d91450.html">docker</a></li>
+                    
+                      <li><a href="tools-podman-a0d41d8c.html">podman</a></li>
+                    
+                  </ul>
+                </td>
+              </tr>
+              
+            
+              
+              <tr><th>type</th><td>概念</td></tr>
+              
+            
+              
+              <tr><th>status</th><td>stable</td></tr>
+              
+            
+          </tbody>
+        </table>
+      </aside>
+      
+    </main>
+
+    <footer class="footer">
+      <div class="muted">由 mdwiki 构建。</div>
+    </footer>
+  </body>
+</html>

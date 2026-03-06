@@ -1,0 +1,1222 @@
+{
+  "total_pages": 100,
+  "explicit_links": 192,
+  "rewritten_links": 192,
+  "auto_links": 36,
+  "missing_title_pages": [],
+  "alias_conflicts": [
+    {
+      "alias": "rg",
+      "candidates": [
+        {
+          "slug": "concepts-rg-缩写-1d474cce",
+          "title": "rg (缩写)"
+        },
+        {
+          "slug": "tools-ripgrep-de861834",
+          "title": "ripgrep"
+        }
+      ]
+    },
+    {
+      "alias": "fd",
+      "candidates": [
+        {
+          "slug": "concepts-文件描述符-dbe57b12",
+          "title": "文件描述符"
+        },
+        {
+          "slug": "tools-fd-4be09a0c",
+          "title": "fd"
+        }
+      ]
+    },
+    {
+      "alias": "env",
+      "candidates": [
+        {
+          "slug": "concepts-环境变量-1b9d143e",
+          "title": "环境变量"
+        },
+        {
+          "slug": "tools-env-04221ab4",
+          "title": "env"
+        }
+      ]
+    }
+  ],
+  "derived_pages": [
+    {
+      "slug": "topic-index",
+      "title": "主题",
+      "href": "topic-index.html"
+    },
+    {
+      "slug": "topic-工具-a72ef18d",
+      "title": "主题: 工具",
+      "href": "topic-工具-a72ef18d.html"
+    },
+    {
+      "slug": "topic-概念-fb6f06ae",
+      "title": "主题: 概念",
+      "href": "topic-概念-fb6f06ae.html"
+    },
+    {
+      "slug": "topic-速查-64234043",
+      "title": "主题: 速查",
+      "href": "topic-速查-64234043.html"
+    },
+    {
+      "slug": "table-index",
+      "title": "表格",
+      "href": "table-index.html"
+    },
+    {
+      "slug": "disambig-index",
+      "title": "消歧",
+      "href": "disambig-index.html"
+    },
+    {
+      "slug": "disambig-env-920f8f58",
+      "title": "消歧: env",
+      "href": "disambig-env-920f8f58.html"
+    },
+    {
+      "slug": "disambig-fd-9f41a95c",
+      "title": "消歧: fd",
+      "href": "disambig-fd-9f41a95c.html"
+    },
+    {
+      "slug": "disambig-rg-f84de6b0",
+      "title": "消歧: rg",
+      "href": "disambig-rg-f84de6b0.html"
+    }
+  ],
+  "pages": [
+    {
+      "slug": "concepts-help-09d9d50b",
+      "title": "--help",
+      "source_rel": "Concepts/--help.md",
+      "outgoing_links": 3,
+      "incoming_links": 2,
+      "auto_links": 1,
+      "broken_links": 0,
+      "ambiguous_links": 0,
+      "unresolved_mentions": 0
+    },
+    {
+      "slug": "tools-awk-f983fa30",
+      "title": "awk",
+      "source_rel": "Tools/awk.md",
+      "outgoing_links": 2,
+      "incoming_links": 1,
+      "auto_links": 0,
+      "broken_links": 0,
+      "ambiguous_links": 0,
+      "unresolved_mentions": 0
+    },
+    {
+      "slug": "tools-bat-5230a55c",
+      "title": "bat",
+      "source_rel": "Tools/bat.md",
+      "outgoing_links": 1,
+      "incoming_links": 1,
+      "auto_links": 0,
+      "broken_links": 0,
+      "ambiguous_links": 0,
+      "unresolved_mentions": 0
+    },
+    {
+      "slug": "tools-chmod-1cc4a224",
+      "title": "chmod",
+      "source_rel": "Tools/chmod.md",
+      "outgoing_links": 2,
+      "incoming_links": 2,
+      "auto_links": 0,
+      "broken_links": 0,
+      "ambiguous_links": 0,
+      "unresolved_mentions": 0
+    },
+    {
+      "slug": "tools-chown-2abd5013",
+      "title": "chown",
+      "source_rel": "Tools/chown.md",
+      "outgoing_links": 2,
+      "incoming_links": 2,
+      "auto_links": 0,
+      "broken_links": 0,
+      "ambiguous_links": 0,
+      "unresolved_mentions": 0
+    },
+    {
+      "slug": "tools-cmake-76e15533",
+      "title": "cmake",
+      "source_rel": "Tools/cmake.md",
+      "outgoing_links": 2,
+      "incoming_links": 2,
+      "auto_links": 0,
+      "broken_links": 0,
+      "ambiguous_links": 0,
+      "unresolved_mentions": 0
+    },
+    {
+      "slug": "tools-conda-8669c8f4",
+      "title": "conda",
+      "source_rel": "Tools/conda.md",
+      "outgoing_links": 4,
+      "incoming_links": 4,
+      "auto_links": 1,
+      "broken_links": 0,
+      "ambiguous_links": 0,
+      "unresolved_mentions": 0
+    },
+    {
+      "slug": "tools-cron-63d60e39",
+      "title": "cron",
+      "source_rel": "Tools/cron.md",
+      "outgoing_links": 2,
+      "incoming_links": 1,
+      "auto_links": 0,
+      "broken_links": 0,
+      "ambiguous_links": 0,
+      "unresolved_mentions": 0
+    },
+    {
+      "slug": "tools-crontab-85dc048b",
+      "title": "crontab",
+      "source_rel": "Tools/crontab.md",
+      "outgoing_links": 1,
+      "incoming_links": 1,
+      "auto_links": 1,
+      "broken_links": 0,
+      "ambiguous_links": 0,
+      "unresolved_mentions": 0
+    },
+    {
+      "slug": "tools-curl-b2e8573e",
+      "title": "curl",
+      "source_rel": "Tools/curl.md",
+      "outgoing_links": 3,
+      "incoming_links": 4,
+      "auto_links": 0,
+      "broken_links": 0,
+      "ambiguous_links": 0,
+      "unresolved_mentions": 0
+    },
+    {
+      "slug": "tools-df-b1ac3622",
+      "title": "df",
+      "source_rel": "Tools/df.md",
+      "outgoing_links": 1,
+      "incoming_links": 1,
+      "auto_links": 0,
+      "broken_links": 0,
+      "ambiguous_links": 0,
+      "unresolved_mentions": 0
+    },
+    {
+      "slug": "tools-dig-fc49aa00",
+      "title": "dig",
+      "source_rel": "Tools/dig.md",
+      "outgoing_links": 1,
+      "incoming_links": 1,
+      "auto_links": 1,
+      "broken_links": 0,
+      "ambiguous_links": 0,
+      "unresolved_mentions": 0
+    },
+    {
+      "slug": "concepts-dns-09db9ccb",
+      "title": "DNS",
+      "source_rel": "Concepts/DNS.md",
+      "outgoing_links": 2,
+      "incoming_links": 7,
+      "auto_links": 0,
+      "broken_links": 0,
+      "ambiguous_links": 0,
+      "unresolved_mentions": 0
+    },
+    {
+      "slug": "tools-docker-29d91450",
+      "title": "docker",
+      "source_rel": "Tools/docker.md",
+      "outgoing_links": 3,
+      "incoming_links": 4,
+      "auto_links": 0,
+      "broken_links": 0,
+      "ambiguous_links": 0,
+      "unresolved_mentions": 0
+    },
+    {
+      "slug": "tools-du-927e62dd",
+      "title": "du",
+      "source_rel": "Tools/du.md",
+      "outgoing_links": 1,
+      "incoming_links": 1,
+      "auto_links": 0,
+      "broken_links": 0,
+      "ambiguous_links": 0,
+      "unresolved_mentions": 0
+    },
+    {
+      "slug": "tools-env-04221ab4",
+      "title": "env",
+      "source_rel": "Tools/env.md",
+      "outgoing_links": 2,
+      "incoming_links": 0,
+      "auto_links": 1,
+      "broken_links": 0,
+      "ambiguous_links": 0,
+      "unresolved_mentions": 0
+    },
+    {
+      "slug": "tools-fd-4be09a0c",
+      "title": "fd",
+      "source_rel": "Tools/fd.md",
+      "outgoing_links": 2,
+      "incoming_links": 2,
+      "auto_links": 1,
+      "broken_links": 0,
+      "ambiguous_links": 0,
+      "unresolved_mentions": 0
+    },
+    {
+      "slug": "tools-find-7c4f4132",
+      "title": "find",
+      "source_rel": "Tools/find.md",
+      "outgoing_links": 2,
+      "incoming_links": 2,
+      "auto_links": 0,
+      "broken_links": 0,
+      "ambiguous_links": 0,
+      "unresolved_mentions": 0
+    },
+    {
+      "slug": "tools-fzf-89c9b40e",
+      "title": "fzf",
+      "source_rel": "Tools/fzf.md",
+      "outgoing_links": 2,
+      "incoming_links": 0,
+      "auto_links": 1,
+      "broken_links": 0,
+      "ambiguous_links": 0,
+      "unresolved_mentions": 0
+    },
+    {
+      "slug": "tools-gh-8b73dcbc",
+      "title": "gh",
+      "source_rel": "Tools/gh.md",
+      "outgoing_links": 1,
+      "incoming_links": 1,
+      "auto_links": 0,
+      "broken_links": 0,
+      "ambiguous_links": 0,
+      "unresolved_mentions": 0
+    },
+    {
+      "slug": "tools-git-a7a160ef",
+      "title": "git",
+      "source_rel": "Tools/git.md",
+      "outgoing_links": 1,
+      "incoming_links": 1,
+      "auto_links": 0,
+      "broken_links": 0,
+      "ambiguous_links": 0,
+      "unresolved_mentions": 0
+    },
+    {
+      "slug": "tools-gpg-b4ad397d",
+      "title": "gpg",
+      "source_rel": "Tools/gpg.md",
+      "outgoing_links": 1,
+      "incoming_links": 0,
+      "auto_links": 0,
+      "broken_links": 0,
+      "ambiguous_links": 0,
+      "unresolved_mentions": 0
+    },
+    {
+      "slug": "tools-grep-6b515177",
+      "title": "grep",
+      "source_rel": "Tools/grep.md",
+      "outgoing_links": 2,
+      "incoming_links": 3,
+      "auto_links": 0,
+      "broken_links": 0,
+      "ambiguous_links": 0,
+      "unresolved_mentions": 0
+    },
+    {
+      "slug": "tools-gzip-bc6ce29d",
+      "title": "gzip",
+      "source_rel": "Tools/gzip.md",
+      "outgoing_links": 1,
+      "incoming_links": 1,
+      "auto_links": 1,
+      "broken_links": 0,
+      "ambiguous_links": 0,
+      "unresolved_mentions": 0
+    },
+    {
+      "slug": "tools-htop-a642191c",
+      "title": "htop",
+      "source_rel": "Tools/htop.md",
+      "outgoing_links": 2,
+      "incoming_links": 2,
+      "auto_links": 1,
+      "broken_links": 0,
+      "ambiguous_links": 0,
+      "unresolved_mentions": 0
+    },
+    {
+      "slug": "tools-ip-8de00c77",
+      "title": "ip",
+      "source_rel": "Tools/ip.md",
+      "outgoing_links": 1,
+      "incoming_links": 0,
+      "auto_links": 0,
+      "broken_links": 0,
+      "ambiguous_links": 0,
+      "unresolved_mentions": 0
+    },
+    {
+      "slug": "tools-journalctl-a3135150",
+      "title": "journalctl",
+      "source_rel": "Tools/journalctl.md",
+      "outgoing_links": 2,
+      "incoming_links": 3,
+      "auto_links": 2,
+      "broken_links": 0,
+      "ambiguous_links": 0,
+      "unresolved_mentions": 0
+    },
+    {
+      "slug": "tools-jq-c31cc8a5",
+      "title": "jq",
+      "source_rel": "Tools/jq.md",
+      "outgoing_links": 3,
+      "incoming_links": 1,
+      "auto_links": 0,
+      "broken_links": 0,
+      "ambiguous_links": 0,
+      "unresolved_mentions": 0
+    },
+    {
+      "slug": "tools-less-ec998ec3",
+      "title": "less",
+      "source_rel": "Tools/less.md",
+      "outgoing_links": 2,
+      "incoming_links": 2,
+      "auto_links": 0,
+      "broken_links": 0,
+      "ambiguous_links": 0,
+      "unresolved_mentions": 0
+    },
+    {
+      "slug": "tools-lsof-0baadd74",
+      "title": "lsof",
+      "source_rel": "Tools/lsof.md",
+      "outgoing_links": 2,
+      "incoming_links": 1,
+      "auto_links": 0,
+      "broken_links": 0,
+      "ambiguous_links": 0,
+      "unresolved_mentions": 0
+    },
+    {
+      "slug": "tools-make-a462d5b7",
+      "title": "make",
+      "source_rel": "Tools/make.md",
+      "outgoing_links": 2,
+      "incoming_links": 1,
+      "auto_links": 0,
+      "broken_links": 0,
+      "ambiguous_links": 0,
+      "unresolved_mentions": 0
+    },
+    {
+      "slug": "tools-mamba-3e4cc871",
+      "title": "mamba",
+      "source_rel": "Tools/mamba.md",
+      "outgoing_links": 1,
+      "incoming_links": 1,
+      "auto_links": 1,
+      "broken_links": 0,
+      "ambiguous_links": 0,
+      "unresolved_mentions": 0
+    },
+    {
+      "slug": "tools-man-3305d72c",
+      "title": "man",
+      "source_rel": "Tools/man.md",
+      "outgoing_links": 2,
+      "incoming_links": 2,
+      "auto_links": 1,
+      "broken_links": 0,
+      "ambiguous_links": 0,
+      "unresolved_mentions": 0
+    },
+    {
+      "slug": "tools-nano-631e90ba",
+      "title": "nano",
+      "source_rel": "Tools/nano.md",
+      "outgoing_links": 1,
+      "incoming_links": 1,
+      "auto_links": 0,
+      "broken_links": 0,
+      "ambiguous_links": 0,
+      "unresolved_mentions": 0
+    },
+    {
+      "slug": "tools-ninja-adf52a11",
+      "title": "ninja",
+      "source_rel": "Tools/ninja.md",
+      "outgoing_links": 1,
+      "incoming_links": 2,
+      "auto_links": 1,
+      "broken_links": 0,
+      "ambiguous_links": 0,
+      "unresolved_mentions": 0
+    },
+    {
+      "slug": "tools-openssl-c366af7f",
+      "title": "openssl",
+      "source_rel": "Tools/openssl.md",
+      "outgoing_links": 2,
+      "incoming_links": 2,
+      "auto_links": 1,
+      "broken_links": 0,
+      "ambiguous_links": 0,
+      "unresolved_mentions": 0
+    },
+    {
+      "slug": "concepts-path-63978fc0",
+      "title": "PATH",
+      "source_rel": "Concepts/PATH.md",
+      "outgoing_links": 2,
+      "incoming_links": 5,
+      "auto_links": 1,
+      "broken_links": 0,
+      "ambiguous_links": 0,
+      "unresolved_mentions": 0
+    },
+    {
+      "slug": "tools-pdm-ebcf4dfd",
+      "title": "pdm",
+      "source_rel": "Tools/pdm.md",
+      "outgoing_links": 3,
+      "incoming_links": 0,
+      "auto_links": 1,
+      "broken_links": 0,
+      "ambiguous_links": 0,
+      "unresolved_mentions": 0
+    },
+    {
+      "slug": "tools-ping-76049d3d",
+      "title": "ping",
+      "source_rel": "Tools/ping.md",
+      "outgoing_links": 1,
+      "incoming_links": 0,
+      "auto_links": 0,
+      "broken_links": 0,
+      "ambiguous_links": 0,
+      "unresolved_mentions": 0
+    },
+    {
+      "slug": "tools-pip-f8ee5457",
+      "title": "pip",
+      "source_rel": "Tools/pip.md",
+      "outgoing_links": 4,
+      "incoming_links": 5,
+      "auto_links": 1,
+      "broken_links": 0,
+      "ambiguous_links": 0,
+      "unresolved_mentions": 0
+    },
+    {
+      "slug": "tools-pipx-6c7bf27a",
+      "title": "pipx",
+      "source_rel": "Tools/pipx.md",
+      "outgoing_links": 3,
+      "incoming_links": 0,
+      "auto_links": 1,
+      "broken_links": 0,
+      "ambiguous_links": 0,
+      "unresolved_mentions": 0
+    },
+    {
+      "slug": "tools-podman-a0d41d8c",
+      "title": "podman",
+      "source_rel": "Tools/podman.md",
+      "outgoing_links": 1,
+      "incoming_links": 1,
+      "auto_links": 1,
+      "broken_links": 0,
+      "ambiguous_links": 0,
+      "unresolved_mentions": 0
+    },
+    {
+      "slug": "tools-poetry-1551aaae",
+      "title": "poetry",
+      "source_rel": "Tools/poetry.md",
+      "outgoing_links": 3,
+      "incoming_links": 0,
+      "auto_links": 1,
+      "broken_links": 0,
+      "ambiguous_links": 0,
+      "unresolved_mentions": 0
+    },
+    {
+      "slug": "tools-ps-6cc9de6e",
+      "title": "ps",
+      "source_rel": "Tools/ps.md",
+      "outgoing_links": 3,
+      "incoming_links": 3,
+      "auto_links": 0,
+      "broken_links": 0,
+      "ambiguous_links": 0,
+      "unresolved_mentions": 0
+    },
+    {
+      "slug": "tools-pyenv-f458857a",
+      "title": "pyenv",
+      "source_rel": "Tools/pyenv.md",
+      "outgoing_links": 2,
+      "incoming_links": 0,
+      "auto_links": 1,
+      "broken_links": 0,
+      "ambiguous_links": 0,
+      "unresolved_mentions": 0
+    },
+    {
+      "slug": "tools-python-dac38821",
+      "title": "python",
+      "source_rel": "Tools/python.md",
+      "outgoing_links": 4,
+      "incoming_links": 9,
+      "auto_links": 0,
+      "broken_links": 0,
+      "ambiguous_links": 0,
+      "unresolved_mentions": 0
+    },
+    {
+      "slug": "concepts-rg-缩写-1d474cce",
+      "title": "rg (缩写)",
+      "source_rel": "Concepts/rg (缩写).md",
+      "outgoing_links": 2,
+      "incoming_links": 0,
+      "auto_links": 1,
+      "broken_links": 0,
+      "ambiguous_links": 0,
+      "unresolved_mentions": 1
+    },
+    {
+      "slug": "tools-ripgrep-de861834",
+      "title": "ripgrep",
+      "source_rel": "Tools/ripgrep.md",
+      "outgoing_links": 5,
+      "incoming_links": 5,
+      "auto_links": 0,
+      "broken_links": 0,
+      "ambiguous_links": 0,
+      "unresolved_mentions": 0
+    },
+    {
+      "slug": "tools-rsync-827e9c06",
+      "title": "rsync",
+      "source_rel": "Tools/rsync.md",
+      "outgoing_links": 2,
+      "incoming_links": 2,
+      "auto_links": 0,
+      "broken_links": 0,
+      "ambiguous_links": 0,
+      "unresolved_mentions": 0
+    },
+    {
+      "slug": "tools-scp-f0993736",
+      "title": "scp",
+      "source_rel": "Tools/scp.md",
+      "outgoing_links": 2,
+      "incoming_links": 2,
+      "auto_links": 1,
+      "broken_links": 0,
+      "ambiguous_links": 0,
+      "unresolved_mentions": 0
+    },
+    {
+      "slug": "tools-sed-4213c32a",
+      "title": "sed",
+      "source_rel": "Tools/sed.md",
+      "outgoing_links": 3,
+      "incoming_links": 1,
+      "auto_links": 0,
+      "broken_links": 0,
+      "ambiguous_links": 0,
+      "unresolved_mentions": 0
+    },
+    {
+      "slug": "concepts-shell-3936868e",
+      "title": "shell",
+      "source_rel": "Concepts/shell.md",
+      "outgoing_links": 3,
+      "incoming_links": 2,
+      "auto_links": 0,
+      "broken_links": 0,
+      "ambiguous_links": 0,
+      "unresolved_mentions": 0
+    },
+    {
+      "slug": "tools-ss-a35ceb28",
+      "title": "ss",
+      "source_rel": "Tools/ss.md",
+      "outgoing_links": 2,
+      "incoming_links": 1,
+      "auto_links": 0,
+      "broken_links": 0,
+      "ambiguous_links": 0,
+      "unresolved_mentions": 0
+    },
+    {
+      "slug": "tools-ssh-b858ef8e",
+      "title": "ssh",
+      "source_rel": "Tools/ssh.md",
+      "outgoing_links": 4,
+      "incoming_links": 5,
+      "auto_links": 0,
+      "broken_links": 0,
+      "ambiguous_links": 0,
+      "unresolved_mentions": 0
+    },
+    {
+      "slug": "concepts-ssh-密钥-763a0359",
+      "title": "SSH 密钥",
+      "source_rel": "Concepts/SSH 密钥.md",
+      "outgoing_links": 2,
+      "incoming_links": 3,
+      "auto_links": 0,
+      "broken_links": 0,
+      "ambiguous_links": 0,
+      "unresolved_mentions": 0
+    },
+    {
+      "slug": "tools-sudo-9d4c8ed8",
+      "title": "sudo",
+      "source_rel": "Tools/sudo.md",
+      "outgoing_links": 1,
+      "incoming_links": 2,
+      "auto_links": 0,
+      "broken_links": 0,
+      "ambiguous_links": 0,
+      "unresolved_mentions": 0
+    },
+    {
+      "slug": "tools-systemctl-5cf7fe5c",
+      "title": "systemctl",
+      "source_rel": "Tools/systemctl.md",
+      "outgoing_links": 2,
+      "incoming_links": 1,
+      "auto_links": 1,
+      "broken_links": 0,
+      "ambiguous_links": 0,
+      "unresolved_mentions": 0
+    },
+    {
+      "slug": "concepts-systemd-57892879",
+      "title": "systemd",
+      "source_rel": "Concepts/systemd.md",
+      "outgoing_links": 2,
+      "incoming_links": 3,
+      "auto_links": 0,
+      "broken_links": 0,
+      "ambiguous_links": 0,
+      "unresolved_mentions": 0
+    },
+    {
+      "slug": "tools-tar-f700bc74",
+      "title": "tar",
+      "source_rel": "Tools/tar.md",
+      "outgoing_links": 2,
+      "incoming_links": 1,
+      "auto_links": 0,
+      "broken_links": 0,
+      "ambiguous_links": 0,
+      "unresolved_mentions": 0
+    },
+    {
+      "slug": "tools-tee-4bee40f3",
+      "title": "tee",
+      "source_rel": "Tools/tee.md",
+      "outgoing_links": 2,
+      "incoming_links": 1,
+      "auto_links": 0,
+      "broken_links": 0,
+      "ambiguous_links": 0,
+      "unresolved_mentions": 0
+    },
+    {
+      "slug": "concepts-tls-2a54b399",
+      "title": "TLS",
+      "source_rel": "Concepts/TLS.md",
+      "outgoing_links": 1,
+      "incoming_links": 3,
+      "auto_links": 0,
+      "broken_links": 0,
+      "ambiguous_links": 0,
+      "unresolved_mentions": 0
+    },
+    {
+      "slug": "tools-tmux-b3320175",
+      "title": "tmux",
+      "source_rel": "Tools/tmux.md",
+      "outgoing_links": 2,
+      "incoming_links": 1,
+      "auto_links": 0,
+      "broken_links": 0,
+      "ambiguous_links": 0,
+      "unresolved_mentions": 0
+    },
+    {
+      "slug": "tools-top-d954c8b2",
+      "title": "top",
+      "source_rel": "Tools/top.md",
+      "outgoing_links": 2,
+      "incoming_links": 2,
+      "auto_links": 0,
+      "broken_links": 0,
+      "ambiguous_links": 0,
+      "unresolved_mentions": 0
+    },
+    {
+      "slug": "tools-traceroute-e906a294",
+      "title": "traceroute",
+      "source_rel": "Tools/traceroute.md",
+      "outgoing_links": 1,
+      "incoming_links": 0,
+      "auto_links": 0,
+      "broken_links": 0,
+      "ambiguous_links": 0,
+      "unresolved_mentions": 0
+    },
+    {
+      "slug": "tools-tree-2e037886",
+      "title": "tree",
+      "source_rel": "Tools/tree.md",
+      "outgoing_links": 1,
+      "incoming_links": 0,
+      "auto_links": 0,
+      "broken_links": 0,
+      "ambiguous_links": 0,
+      "unresolved_mentions": 0
+    },
+    {
+      "slug": "tools-unzip-6638af90",
+      "title": "unzip",
+      "source_rel": "Tools/unzip.md",
+      "outgoing_links": 1,
+      "incoming_links": 1,
+      "auto_links": 1,
+      "broken_links": 0,
+      "ambiguous_links": 0,
+      "unresolved_mentions": 0
+    },
+    {
+      "slug": "tools-uv-5a6c0952",
+      "title": "uv",
+      "source_rel": "Tools/uv.md",
+      "outgoing_links": 5,
+      "incoming_links": 5,
+      "auto_links": 3,
+      "broken_links": 0,
+      "ambiguous_links": 0,
+      "unresolved_mentions": 0
+    },
+    {
+      "slug": "tools-venv-c0756d15",
+      "title": "venv",
+      "source_rel": "Tools/venv.md",
+      "outgoing_links": 2,
+      "incoming_links": 3,
+      "auto_links": 1,
+      "broken_links": 0,
+      "ambiguous_links": 0,
+      "unresolved_mentions": 0
+    },
+    {
+      "slug": "tools-vim-cc0fa547",
+      "title": "vim",
+      "source_rel": "Tools/vim.md",
+      "outgoing_links": 1,
+      "incoming_links": 1,
+      "auto_links": 0,
+      "broken_links": 0,
+      "ambiguous_links": 0,
+      "unresolved_mentions": 0
+    },
+    {
+      "slug": "tools-virtualenv-f7c2f55d",
+      "title": "virtualenv",
+      "source_rel": "Tools/virtualenv.md",
+      "outgoing_links": 2,
+      "incoming_links": 3,
+      "auto_links": 1,
+      "broken_links": 0,
+      "ambiguous_links": 0,
+      "unresolved_mentions": 0
+    },
+    {
+      "slug": "tools-wget-f3de459a",
+      "title": "wget",
+      "source_rel": "Tools/wget.md",
+      "outgoing_links": 1,
+      "incoming_links": 1,
+      "auto_links": 0,
+      "broken_links": 0,
+      "ambiguous_links": 0,
+      "unresolved_mentions": 0
+    },
+    {
+      "slug": "tools-which-eb3f0334",
+      "title": "which",
+      "source_rel": "Tools/which.md",
+      "outgoing_links": 1,
+      "incoming_links": 1,
+      "auto_links": 1,
+      "broken_links": 0,
+      "ambiguous_links": 0,
+      "unresolved_mentions": 0
+    },
+    {
+      "slug": "tools-xargs-7a08b08d",
+      "title": "xargs",
+      "source_rel": "Tools/xargs.md",
+      "outgoing_links": 2,
+      "incoming_links": 3,
+      "auto_links": 0,
+      "broken_links": 0,
+      "ambiguous_links": 0,
+      "unresolved_mentions": 0
+    },
+    {
+      "slug": "tools-yq-0de93378",
+      "title": "yq",
+      "source_rel": "Tools/yq.md",
+      "outgoing_links": 1,
+      "incoming_links": 1,
+      "auto_links": 1,
+      "broken_links": 0,
+      "ambiguous_links": 0,
+      "unresolved_mentions": 0
+    },
+    {
+      "slug": "tools-zip-659be6c3",
+      "title": "zip",
+      "source_rel": "Tools/zip.md",
+      "outgoing_links": 1,
+      "incoming_links": 2,
+      "auto_links": 0,
+      "broken_links": 0,
+      "ambiguous_links": 0,
+      "unresolved_mentions": 0
+    },
+    {
+      "slug": "concepts-代理与环境变量-e751b37c",
+      "title": "代理与环境变量",
+      "source_rel": "Concepts/代理与环境变量.md",
+      "outgoing_links": 2,
+      "incoming_links": 1,
+      "auto_links": 1,
+      "broken_links": 0,
+      "ambiguous_links": 0,
+      "unresolved_mentions": 0
+    },
+    {
+      "slug": "concepts-作业控制-bd062b77",
+      "title": "作业控制",
+      "source_rel": "Concepts/作业控制.md",
+      "outgoing_links": 1,
+      "incoming_links": 0,
+      "auto_links": 0,
+      "broken_links": 0,
+      "ambiguous_links": 0,
+      "unresolved_mentions": 0
+    },
+    {
+      "slug": "concepts-信号-c65aa478",
+      "title": "信号",
+      "source_rel": "Concepts/信号.md",
+      "outgoing_links": 1,
+      "incoming_links": 1,
+      "auto_links": 0,
+      "broken_links": 0,
+      "ambiguous_links": 0,
+      "unresolved_mentions": 0
+    },
+    {
+      "slug": "concepts-包管理器-2f5688f1",
+      "title": "包管理器",
+      "source_rel": "Concepts/包管理器.md",
+      "outgoing_links": 1,
+      "incoming_links": 0,
+      "auto_links": 0,
+      "broken_links": 0,
+      "ambiguous_links": 0,
+      "unresolved_mentions": 0
+    },
+    {
+      "slug": "concepts-卷与挂载-d444073e",
+      "title": "卷与挂载",
+      "source_rel": "Concepts/卷与挂载.md",
+      "outgoing_links": 1,
+      "incoming_links": 1,
+      "auto_links": 0,
+      "broken_links": 0,
+      "ambiguous_links": 0,
+      "unresolved_mentions": 0
+    },
+    {
+      "slug": "concepts-命令行参数-e83302be",
+      "title": "命令行参数",
+      "source_rel": "Concepts/命令行参数.md",
+      "outgoing_links": 2,
+      "incoming_links": 1,
+      "auto_links": 0,
+      "broken_links": 0,
+      "ambiguous_links": 0,
+      "unresolved_mentions": 0
+    },
+    {
+      "slug": "cheatsheets-命令行排障清单-d1b91b78",
+      "title": "命令行排障清单",
+      "source_rel": "Cheatsheets/命令行排障清单.md",
+      "outgoing_links": 4,
+      "incoming_links": 0,
+      "auto_links": 0,
+      "broken_links": 0,
+      "ambiguous_links": 0,
+      "unresolved_mentions": 0
+    },
+    {
+      "slug": "concepts-容器基础-214032ed",
+      "title": "容器基础",
+      "source_rel": "Concepts/容器基础.md",
+      "outgoing_links": 2,
+      "incoming_links": 1,
+      "auto_links": 0,
+      "broken_links": 0,
+      "ambiguous_links": 0,
+      "unresolved_mentions": 0
+    },
+    {
+      "slug": "concepts-文件描述符-dbe57b12",
+      "title": "文件描述符",
+      "source_rel": "Concepts/文件描述符.md",
+      "outgoing_links": 3,
+      "incoming_links": 2,
+      "auto_links": 0,
+      "broken_links": 0,
+      "ambiguous_links": 0,
+      "unresolved_mentions": 0
+    },
+    {
+      "slug": "concepts-文件系统层次结构-2c0860b8",
+      "title": "文件系统层次结构",
+      "source_rel": "Concepts/文件系统层次结构.md",
+      "outgoing_links": 1,
+      "incoming_links": 2,
+      "auto_links": 0,
+      "broken_links": 0,
+      "ambiguous_links": 0,
+      "unresolved_mentions": 0
+    },
+    {
+      "slug": "concepts-日志-3a884292",
+      "title": "日志",
+      "source_rel": "Concepts/日志.md",
+      "outgoing_links": 1,
+      "incoming_links": 3,
+      "auto_links": 0,
+      "broken_links": 0,
+      "ambiguous_links": 0,
+      "unresolved_mentions": 0
+    },
+    {
+      "slug": "concepts-权限模型-f45f792e",
+      "title": "权限模型",
+      "source_rel": "Concepts/权限模型.md",
+      "outgoing_links": 3,
+      "incoming_links": 3,
+      "auto_links": 0,
+      "broken_links": 0,
+      "ambiguous_links": 0,
+      "unresolved_mentions": 0
+    },
+    {
+      "slug": "concepts-标准输入输出-4929c07a",
+      "title": "标准输入输出",
+      "source_rel": "Concepts/标准输入输出.md",
+      "outgoing_links": 2,
+      "incoming_links": 4,
+      "auto_links": 0,
+      "broken_links": 0,
+      "ambiguous_links": 0,
+      "unresolved_mentions": 0
+    },
+    {
+      "slug": "concepts-正则表达式-298da08d",
+      "title": "正则表达式",
+      "source_rel": "Concepts/正则表达式.md",
+      "outgoing_links": 2,
+      "incoming_links": 3,
+      "auto_links": 1,
+      "broken_links": 0,
+      "ambiguous_links": 0,
+      "unresolved_mentions": 1
+    },
+    {
+      "slug": "concepts-环境变量-1b9d143e",
+      "title": "环境变量",
+      "source_rel": "Concepts/环境变量.md",
+      "outgoing_links": 2,
+      "incoming_links": 5,
+      "auto_links": 0,
+      "broken_links": 0,
+      "ambiguous_links": 0,
+      "unresolved_mentions": 0
+    },
+    {
+      "slug": "concepts-用户与组-52bb6790",
+      "title": "用户与组",
+      "source_rel": "Concepts/用户与组.md",
+      "outgoing_links": 2,
+      "incoming_links": 2,
+      "auto_links": 0,
+      "broken_links": 0,
+      "ambiguous_links": 0,
+      "unresolved_mentions": 0
+    },
+    {
+      "slug": "concepts-管道-31378619",
+      "title": "管道",
+      "source_rel": "Concepts/管道.md",
+      "outgoing_links": 3,
+      "incoming_links": 9,
+      "auto_links": 0,
+      "broken_links": 0,
+      "ambiguous_links": 0,
+      "unresolved_mentions": 0
+    },
+    {
+      "slug": "concepts-终端与-tty-ef8290b5",
+      "title": "终端与 TTY",
+      "source_rel": "Concepts/终端与 TTY.md",
+      "outgoing_links": 2,
+      "incoming_links": 4,
+      "auto_links": 0,
+      "broken_links": 0,
+      "ambiguous_links": 0,
+      "unresolved_mentions": 0
+    },
+    {
+      "slug": "concepts-编码与-utf-8-ccc4a2dc",
+      "title": "编码与 UTF-8",
+      "source_rel": "Concepts/编码与 UTF-8.md",
+      "outgoing_links": 1,
+      "incoming_links": 0,
+      "auto_links": 0,
+      "broken_links": 0,
+      "ambiguous_links": 0,
+      "unresolved_mentions": 0
+    },
+    {
+      "slug": "concepts-软链接与硬链接-c3d9553f",
+      "title": "软链接与硬链接",
+      "source_rel": "Concepts/软链接与硬链接.md",
+      "outgoing_links": 1,
+      "incoming_links": 0,
+      "auto_links": 0,
+      "broken_links": 0,
+      "ambiguous_links": 0,
+      "unresolved_mentions": 0
+    },
+    {
+      "slug": "concepts-进程与线程-a0476e98",
+      "title": "进程与线程",
+      "source_rel": "Concepts/进程与线程.md",
+      "outgoing_links": 2,
+      "incoming_links": 2,
+      "auto_links": 0,
+      "broken_links": 0,
+      "ambiguous_links": 0,
+      "unresolved_mentions": 0
+    },
+    {
+      "slug": "concepts-退出码-876b5a59",
+      "title": "退出码",
+      "source_rel": "Concepts/退出码.md",
+      "outgoing_links": 1,
+      "incoming_links": 2,
+      "auto_links": 0,
+      "broken_links": 0,
+      "ambiguous_links": 0,
+      "unresolved_mentions": 0
+    },
+    {
+      "slug": "concepts-通配符-942d1be9",
+      "title": "通配符",
+      "source_rel": "Concepts/通配符.md",
+      "outgoing_links": 1,
+      "incoming_links": 1,
+      "auto_links": 1,
+      "broken_links": 0,
+      "ambiguous_links": 0,
+      "unresolved_mentions": 0
+    },
+    {
+      "slug": "concepts-重定向-29cc6a9e",
+      "title": "重定向",
+      "source_rel": "Concepts/重定向.md",
+      "outgoing_links": 2,
+      "incoming_links": 4,
+      "auto_links": 0,
+      "broken_links": 0,
+      "ambiguous_links": 0,
+      "unresolved_mentions": 0
+    },
+    {
+      "slug": "concepts-镜像与容器-1fe4790c",
+      "title": "镜像与容器",
+      "source_rel": "Concepts/镜像与容器.md",
+      "outgoing_links": 2,
+      "incoming_links": 2,
+      "auto_links": 0,
+      "broken_links": 0,
+      "ambiguous_links": 0,
+      "unresolved_mentions": 0
+    }
+  ],
+  "broken_links": [],
+  "ambiguous_links": [],
+  "unresolved_mentions": [
+    {
+      "source_slug": "concepts-rg-缩写-1d474cce",
+      "text": "rg",
+      "context": "rg (缩写)：rg 可能指 ripgrep，也可能指其他缩写。",
+      "candidates": [
+        "concepts-rg-缩写-1d474cce",
+        "tools-ripgrep-de861834"
+      ],
+      "reason": "ambiguous"
+    },
+    {
+      "source_slug": "concepts-正则表达式-298da08d",
+      "text": "rg",
+      "context": "正则表达式：模式匹配语言（grep/rg 常用）。",
+      "candidates": [
+        "concepts-rg-缩写-1d474cce",
+        "tools-ripgrep-de861834"
+      ],
+      "reason": "ambiguous"
+    }
+  ],
+  "generated_at": "2026-03-06T06:30:48+00:00"
+}
