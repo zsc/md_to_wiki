@@ -1,0 +1,16 @@
+site_name: My Wiki
+site_lang: en
+source_dir: content
+output_dir: html
+base_url: ./
+auto_link_plain_mentions: true
+max_auto_links_per_paragraph: 3
+infobox_frontmatter_keys:
+  - infobox
+  - type
+  - status
+  - created
+ignore_dirs:
+  - .git
+  - node_modules
+ignore_files: []

@@ -1,0 +1,17 @@
+site_name: Linux 命令行工具百科
+site_lang: zh-CN
+source_dir: example_linux/content
+output_dir: example_linux/html
+base_url: ./
+auto_link_plain_mentions: true
+max_auto_links_per_paragraph: 3
+infobox_frontmatter_keys:
+  - infobox
+  - type
+  - status
+  - created
+ignore_dirs:
+  - .git
+  - node_modules
+ignore_files: []
+

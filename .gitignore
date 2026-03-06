@@ -1,0 +1,7 @@
+html/
+example_test/html/
+example_linux/html/
+__pycache__/
+.pytest_cache/
+*.pyc
+.DS_Store

@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="{{ site_lang }}">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{{ site_name }}</title>
+    <link rel="stylesheet" href="assets/site.css" />
+    <script defer src="assets/site.js"></script>
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="topbar-inner">
+        <a class="brand" href="index.html">{{ site_name }}</a>
+        <div class="topbar-spacer"></div>
+        <input id="searchBox" class="search" type="search" placeholder="{{ labels.search_placeholder }}" autocomplete="off" />
+      </div>
+      <div id="searchResults" class="search-results" hidden></div>
+    </header>
+
+    <main class="index">
+      <h1>{{ site_name }}</h1>
+      <p class="muted">{{ description }}</p>
+      <p>
+        <a href="topic-index.html">{{ labels.topics }}</a> ·
+        <a href="table-index.html">{{ labels.tables }}</a> ·
+        <a href="disambig-index.html">{{ labels.disambiguation }}</a>
+      </p>
+
+      <section class="index-section">
+        <h2>{{ labels.core_pages }}</h2>
+        <ul>
+          {% for p in core_pages %}
+          <li>
+            <a href="{{ p.slug }}.html">{{ p.canonical_title }}</a>
+            <span class="muted">({{ p.incoming_links | length }} links)</span>
+          </li>
+          {% endfor %}
+        </ul>
+      </section>
+
+      <section class="index-section">
+        <h2>{{ labels.all_pages }} ({{ pages | length }})</h2>
+        <ul class="index-pages">
+          {% for p in pages %}
+          <li><a href="{{ p.slug }}.html">{{ p.canonical_title }}</a></li>
+          {% endfor %}
+        </ul>
+      </section>
+
+      <section class="index-section">
+        <h2>{{ labels.build }}</h2>
+        <div class="muted">{{ build_time }}</div>
+        <div class="muted">{{ labels.auto_links }}: {{ stats.auto_links }} · {{ labels.broken_links }}: {{ stats.broken_links }} · {{ labels.ambiguous_mentions }}: {{ stats.ambiguous_mentions }}</div>
+      </section>
+    </main>
+  </body>
+</html>

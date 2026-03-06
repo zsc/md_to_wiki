@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="{{ site_lang }}">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{{ page.canonical_title }} - {{ site_name }}</title>
+    <link rel="stylesheet" href="assets/site.css" />
+    <script defer src="assets/site.js"></script>
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="topbar-inner">
+        <a class="brand" href="index.html">{{ site_name }}</a>
+        <div class="topbar-spacer"></div>
+        <input id="searchBox" class="search" type="search" placeholder="{{ labels.search_placeholder }}" autocomplete="off" />
+      </div>
+      <div id="searchResults" class="search-results" hidden></div>
+    </header>
+
+    <main class="layout">
+      <aside class="sidebar">
+        <div class="sidebar-title">{{ labels.navigation }}</div>
+        <ul class="sidebar-list">
+          <li><a href="index.html">{{ labels.home }}</a></li>
+          <li><a href="topic-index.html">{{ labels.topics }}</a></li>
+          <li><a href="table-index.html">{{ labels.tables }}</a></li>
+          <li><a href="disambig-index.html">{{ labels.disambiguation }}</a></li>
+        </ul>
+        <div class="sidebar-title">{{ labels.all_pages }}</div>
+        <ul class="sidebar-list sidebar-pages">
+          {% for p in site_pages %}
+          <li><a href="{{ p.slug }}.html">{{ p.canonical_title }}</a></li>
+          {% endfor %}
+        </ul>
+      </aside>
+
+      <article class="content">
+        <h1 class="page-title">{{ page.canonical_title }}</h1>
+        <div class="muted">{{ labels.source }}: {{ page.source_rel.as_posix() }}</div>
+
+        {% if toc_html %}
+          {{ toc_html | safe }}
+        {% endif %}
+
+        <div class="page-body">
+          {{ page.html_content | safe }}
+        </div>
+
+        <section class="links-section">
+          <h2>{{ labels.links }}</h2>
+          {% if outgoing_targets %}
+            <h3>{{ labels.links_from }}</h3>
+            <ul>
+              {% for slug in outgoing_targets %}
+                <li><a href="{{ slug }}.html">{{ title_by_slug.get(slug, slug) }}</a></li>
+              {% endfor %}
+            </ul>
+          {% else %}
+            <div class="muted">{{ labels.no_outgoing }}</div>
+          {% endif %}
+
+          {% if incoming_sources %}
+            <h3>{{ labels.links_to }}</h3>
+            <ul>
+              {% for slug in incoming_sources %}
+                <li><a href="{{ slug }}.html">{{ title_by_slug.get(slug, slug) }}</a></li>
+              {% endfor %}
+            </ul>
+          {% else %}
+            <div class="muted">{{ labels.no_incoming }}</div>
+          {% endif %}
+        </section>
+      </article>
+
+      {% if page.infobox %}
+      <aside class="infobox">
+        <div class="infobox-title">Info</div>
+        <table class="infobox-table">
+          <tbody>
+            {% for k, v in page.infobox.items() %}
+              {% if v is string %}
+              <tr><th>{{ k }}</th><td>{{ v | linkify }}</td></tr>
+              {% elif v is sequence %}
+              <tr>
+                <th>{{ k }}</th>
+                <td>
+                  <ul>
+                    {% for item in v %}
+                      <li>{{ item | linkify }}</li>
+                    {% endfor %}
+                  </ul>
+                </td>
+              </tr>
+              {% else %}
+              <tr><th>{{ k }}</th><td>{{ v }}</td></tr>
+              {% endif %}
+            {% endfor %}
+          </tbody>
+        </table>
+      </aside>
+      {% endif %}
+    </main>
+
+    <footer class="footer">
+      <div class="muted">{{ labels.built_by }}</div>
+    </footer>
+  </body>
+</html>
